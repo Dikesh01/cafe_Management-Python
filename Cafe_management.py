@@ -38,3 +38,5 @@ if another_order == "Yes":
 print(f"The total order \n{item_1} :{item_1qty} Qty. \n{item_2} :{item_2qty} Qty \nAnd Total amount to pay is Rs.{order_total}/- \nThank you!! Visit again...")
 
 
+
+
